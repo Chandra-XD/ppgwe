@@ -1,146 +1,169 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-<title>Links To My Accounts</title>
-   <meta charset="utf-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1" />
-   <meta name="theme-color" content="#343a40" />
-   <meta
-          name="description"
-          content="Links To My Accounts | Chandra-XD"
-  />  
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta property="og:site_name" name="og:site_name" content="Links To My Accounts">
-    <meta property="og:title" name="og:title" content="Links To My Accounts">
-    <meta property="og:type" name="og:type" content="website">
-    <meta property="og:url" name="og:url" content="https://pnggilajacn.my.id">
-    <meta property="og:description" name="og:description" content="https://pnggilajacn.my.id">
-    <meta property="og:image" name="og:image" content="https://i.ibb.co/M13kDfz/pnggilajacn-my-id.jpg">
-    <meta property="og:image:secure_url" name="og:image:secure_url" content="https://i.ibb.co/M13kDfz/pnggilajacn-my-id.jpg">
-    <meta property="og:image:type" name="og:image:type" content="image/png">
-    <link rel="shortcut icon" href="https://i.ibb.co/M13kDfz/pnggilajacn-my-id.jpg" />
-    <link rel="icon" href="https://i.ibb.co/M13kDfz/pnggilajacn-my-id.jpg" type="image/x-icon" />
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-     <style>
-       body{
-         background-color: #faf8ef;
-       }
-       h5{
-             color: #343a40;
-       }
-       .name{
-           color: #343a40;
-       }
-       .love{
-           color: #343a40 !important;
-       }
-       /*----------------- Mail-------------------- */
-       #email{
-           text-decoration: none;
-           float: right;
-           color:#343a40;
-       }
-       .footer{
-           margin-top: 5% !important;
-           margin-bottom: 10px;
-       }
-       @media (max-width: 479px) {
-            .footer{
-            margin-top: 35% !important;
-            }
-       }
-       /*----------------- Jam ------------------ */
-       #clock {
-      font-size: 25px;
-      text-align: center;
-      margin-top: 20px;
-    }
-     </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Candra — portofolio seadanya</title>
+<link rel="icon" href="pp.jpg">
+<link rel="canonical" href="https://ppgwe.my.id">
+<meta name="description" content="Halaman pribadi Muhammad Candra (Chandra-XD). Project gabutan, bot, dan link sosmed.">
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+    max-width: 42rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    background: #faf6ec;
+    color: #1c1c1a;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #171713; color: #e8e6df; }
+    a { color: #8ec7ff; }
+    hr, .kotak { border-color: #44423a; }
+    .redup { color: #a8a499; }
+  }
+  h1 { font-size: 2rem; margin: 0.4rem 0 0.2rem; line-height: 1.2; }
+  h2 { font-size: 1.25rem; margin: 2.2rem 0 0.6rem; }
+  a { color: #0f6b4f; text-decoration-color: #9fc9b8; text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  hr { border: 0; border-top: 1px dashed #b9b4a4; margin: 2rem 0; }
+  .kepala { display: flex; gap: 1.1rem; align-items: center; }
+  .kepala img {
+    width: 84px; height: 84px; object-fit: cover;
+    border: 1px solid #b9b4a4; border-radius: 50%;
+  }
+  .redup { color: #6d6a5e; }
+  .kotak {
+    border: 1px dashed #b9b4a4;
+    border-left: 4px solid #0f6b4f;
+    padding: 0.8rem 1rem;
+    margin: 1.2rem 0;
+    background: rgba(15, 107, 79, 0.05);
+  }
+  .proyek { list-style: none; padding: 0; }
+  .proyek li {
+    border-left: 3px solid #d8d2bd;
+    padding: 0.15rem 0 0.15rem 0.9rem;
+    margin: 0.9rem 0;
+  }
+  .proyek li:hover { border-left-color: #0f6b4f; }
+  .tag {
+    font-family: ui-monospace, Menlo, Consolas, monospace;
+    font-size: 0.78rem;
+    border: 1px solid #b9b4a4;
+    border-radius: 999px;
+    padding: 0.05rem 0.5rem;
+    white-space: nowrap;
+  }
+  .tautan a {
+    display: inline-block;
+    border: 1px solid #b9b4a4;
+    border-radius: 999px;
+    padding: 0.15rem 0.75rem;
+    margin: 0.15rem 0;
+    text-decoration: none;
+  }
+  .tautan a:hover { border-color: #0f6b4f; }
+  .tautan { list-style: none; padding: 0; }
+  ul { padding-left: 1.2rem; }
+  li { margin: 0.35rem 0; }
+  .tautan { columns: 2; column-gap: 2rem; }
+  .tautan li { break-inside: avoid; }
+  footer { margin-top: 3rem; font-size: 0.92rem; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.92em; }
+</style>
 </head>
 <body>
 
-<!-- Musikkk..... -->
-<audio class="audios" src="https://github.com/Chandra-XD/cn-grabbed-result/raw/main/sound/AUD-20230403-WA0026.mp3" autoplay type="audio" loop=""></audio>
+<div class="kepala">
+  <img src="pp.jpg" alt="Foto Candra">
+  <div>
+    <h1>Halo, gw Candra.</h1>
+    <div class="redup">Muhammad Candra · Citeureup, Bogor · @Chandra-XD</div>
+  </div>
+</div>
 
-<div class="container">
-  <div class="media mt-5">
-    <img src="https://i.ibb.co/9HxHMBK/cdn-pnggilajacn-my-id.jpg" class="m-3" alt="image" width="75px" height="75px">
-    <div class="media-body m-2">
-      <h5 class="align-items-center mt-2">Muhammad Candra</h5>
-      <p>Hello!
-      I am Candra..
-      Based in Bogor, Jawa Barat, Indonesia.</p>
-    </div>
-  </div>
-  <div id="clock"></div>
-  <button onclick="PlayOrPause()">Pause / Play Audio</button>
-<div class="mt-4">
-  <a href="https://s.id/pnggilajacn" class="btn btn-outline-dark btn-block" role="button" target="_blank"><i class="fab fa-whatsapp-square">&nbsp;</i>WhatsApp</a>
-  <br>
-  <a href="https://github.com/Chandra-XD" class="btn btn-outline-dark btn-block" role="button" target="_blank"><i class="fab fa-github">&nbsp;</i>Github</a>
-  <br>
-  <a href="https://twitter.com/Chandra_XD307" class="btn btn-outline-dark btn-block" role="button" target="_blank"><i class="fab fa-twitter">&nbsp;</i>Twitter</a>
-  <br>
-  <a href="https://pnggilajacn.blogspot.com" class="btn btn-outline-dark btn-block" role="button" target="_blank"><i class="fab fa-blogger">&nbsp;</i>Blogger</a>
-  <br>
-  <a href="https://youtube.com/c/ChandraXD307" class="btn btn-outline-dark btn-block" role="button" target="_blank"><i class="fab fa-youtube">&nbsp;</i>Youtube</a>
-  <br>
-  <a href="https://t.me/pnggilajacn" class="btn btn-outline-dark btn-block" role="button" target="_blank"><i class="fab fa-telegram">&nbsp;</i>Telegram</a>
-  <br>
-  <a href="https://www.facebook.com/pnggilajacn" class="btn btn-outline-dark btn-block" role="button" target="_blank"><i class="fab fa-facebook">&nbsp;</i>Facebook</a>
-  <br>
-  <a href="https://www.instagram.com/pngglajacn" class="btn btn-outline-dark btn-block" role="button" target="_blank"><i class="fab fa-instagram">&nbsp;</i>Instagram</a>
-  <br>
-  <a href="https://api.whatsapp.com/send?phone=628990085223&text=.menu" class="btn btn-outline-dark btn-block" role="button" target="_blank"><i class="fab fa-nimblr">&nbsp;</i>Bot WhatsApp</a>
-  <br>
-  <a href="https://chat.whatsapp.com/FXyktzaoWTl0biIUl6VvDM" class="btn btn-outline-dark btn-block" role="button" target="_blank"><i class="fab fa-whatsapp-square">&nbsp;</i>Group WhatsApp</a>
-  <br>
-  <a href="https://vipp-tv5.vercel.app" class="btn btn-outline-dark btn-block" role="button" target="_blank"><i class="fab fa-youtube-square">&nbsp;</i>Streaming Anime</a>
-  <br>
-  <a href="" class="btn btn-outline-dark btn-block" role="button" target="_blank"><i class="fa fa-code">&nbsp;</i>My Rest Api</a>
+<p>
+  Ini halaman pribadi gw. Isinya project-project gabutan, bot yang pernah
+  gw bikin, sama link sosmed gw. Udah, itu aja.
+</p>
+
+<div class="kotak">
+  <strong>Jujur-jujuran dulu:</strong> gw sebenarnya nggak jago ngoding.
+  Paham dasar-dasarnya aja. Kebanyakan project di bawah ini hasil ngulik
+  sendiri, nanya-nanya, dan dibantu AI. Kalo ada yang error, ya namanya
+  juga belajar.
 </div>
-        <!--------------------Footer---------------------------->
-  <div class="footer mt-5">
-    <hr/>
-    <h6>Jangan takut akan kegagalan, karna kegagalan itu langkah pertama menuju kesuksesan <span class="love">♥</span></h6>
-    <h6>
-      Proudly Hosted By
-      <a href="https://pnggilajacn.my.id" class="name" target="_blank">Chandra-XD</a>
-      <a id="email" href="mailto:tjandraa@proton.me"> <i class="fa fa-envelope"> </i> </a>
-    </h6>
-  </div>
-</div>
+
+<h2>Yang pernah gw bikin / utak-atik</h2>
+<ul class="proyek">
+  <li>
+    <a href="https://github.com/Chandra-XD/ItsukaChan">ItsukaChan</a> —
+    bot WhatsApp simpel, fokusnya downloader sama self-bot.
+    Project lama yang paling rame di GitHub gw. <span class="tag">JavaScript</span> <span class="tag">bot WA</span>
+  </li>
+  <li>
+    <a href="https://github.com/Chandra-XD/temp-email-bot">temp-email-bot</a> —
+    bot Telegram buat email sementara terima-saja. Kirim alamat bebas,
+    bot pantau 5 menit, email verifikasi/OTP diteruskan ke chat.
+    Kodenya terbuka, silakan pakai buat bikin versi sendiri. <span class="tag">Node.js</span> <span class="tag">bot Telegram</span> <span class="tag">open source</span>
+  </li>
+  <li>
+    <a href="https://s.id/ppgwe">Streaming Anime</a> dan
+    <a href="https://api.itsukachan.my.id">My Rest Api</a> —
+    hasil utak-atik lama, masih gw taruh di sini buat kenang-kenangan.
+  </li>
+  <li>
+    Halaman ini sendiri. Dulu isinya cuma daftar link, sekarang gw
+    rapihin dikit biar nggak malu-maluin.
+  </li>
+</ul>
+
+<h2>Yang gw bisa (dikit-dikit)</h2>
+<ul>
+  <li>HTML &amp; CSS dasar, JavaScript dasar</li>
+  <li>Node.js buat bot Telegram / WhatsApp sederhana</li>
+  <li>Git &amp; GitHub, hosting bot di server kecil</li>
+  <li>Ngulik tools AI buat bantu kerjaan sehari-hari</li>
+</ul>
+<p class="redup">
+  Di luar itu gw masih belajar. Jangan tanya algoritma ribet, gw nyerah.
+</p>
+
+<hr>
+
+<h2>Link gw di mana-mana</h2>
+<ul class="tautan">
+  <li><a href="https://s.id/pnggilajacn">WhatsApp</a></li>
+  <li><a href="https://t.me/pnggilajacn">Telegram</a></li>
+  <li><a href="https://www.instagram.com/clybq">Instagram</a></li>
+  <li><a href="https://facebook.com/pnggilajacn">Facebook</a></li>
+  <li><a href="https://x.com/pnggilajacn">Twitter / X</a></li>
+  <li><a href="https://youtube.com/@ChandraXD307">YouTube</a></li>
+  <li><a href="https://github.com/Chandra-XD">GitHub</a></li>
+  <li><a href="http://candra-chan.blogspot.com/2022/12/itsukachan.html?m=1">Blogger</a></li>
+  <li><a href="https://wa.me/6285691037239?text=.menu">Bot WhatsApp</a></li>
+  <li><a href="https://chat.whatsapp.com/JLr0d8Kkq3M5f0vQk9Zy7L">Group WhatsApp</a></li>
+  <li><a href="https://ppgwe.my.id">ppgwe.my.id</a></li>
+  <li><a href="mailto:muhammadcandra@x.cxx.my.id">Email</a></li>
+</ul>
+
+<hr>
+
+<p>
+  <em>“Jangan takut akan kegagalan, karna kegagalan itu langkah pertama
+  menuju kesuksesan.”</em>
+  <span class="redup">— kata-kata di halaman lama gw, masih gw simpan.</span>
+</p>
+
+<footer class="redup">
+  Dibikin seadanya, satu file <code>index.html</code>, tanpa framework.
+  Sumbernya terbuka di
+  <a href="https://github.com/Chandra-XD/ppgwe">github.com/Chandra-XD/ppgwe</a>.
+</footer>
+
 </body>
-<script>
-var aud = document.querySelector(".audios")
-if (music) audio.src = music
-
-function PlayOrPause() {
-  if (aud.paused) {
-    aud.play();
-  } else {
-    aud.pause();
-  }
-}
-</script>
-<script>
-    function displayTime() {
-      var date = new Date();
-      var hours = date.getHours();
-      var minutes = date.getMinutes();
-      var seconds = date.getSeconds();
-
-      hours = (hours < 10) ? "0" + hours : hours;
-      minutes = (minutes < 10) ? "0" + minutes : minutes;
-      seconds = (seconds < 10) ? "0" + seconds : seconds;
-
-      var time = hours + ":" + minutes + ":" + seconds;
-
-      document.getElementById("clock").innerText = time;
-      setTimeout(displayTime, 1000);
-    }
-
-    displayTime();
-  </script>
 </html>
