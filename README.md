@@ -12,9 +12,8 @@ Kebanyakan project hasil ngulik sendiri dan dibantu AI.
 ## Isi repo
 
 - `index.html` — halamannya, satu file, tanpa framework
-- `pp.jpg` — foto profil
 
-Live di [ppgwe.my.id](https://ppgwe.my.id) /
+Live di [pnggilajacn.vercel.app](https://pnggilajacn.vercel.app/) /
 [chandra-xd.github.io/ppgwe](https://chandra-xd.github.io/ppgwe/).
 
 Silakan fork buat bikin versi sendiri, ganti isinya sama punya kamu.
