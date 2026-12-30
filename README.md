@@ -13,6 +13,10 @@ Kebanyakan project hasil ngulik sendiri dan dibantu AI.
 
 - `index.html` — halamannya, satu file, tanpa framework
 
+Project terbaru: **[NEW] Chaos Island: Absurd Disasters**, game Roblox
+survival 12 bencana acak, 5 map, bangunan hancur berkeping-keping.
+Main di [roblox.com/games/135619610220411](https://www.roblox.com/games/135619610220411/Chaos-Island-Absurd-Disasters).
+
 Live di [pnggilajacn.vercel.app](https://pnggilajacn.vercel.app/) /
 [chandra-xd.github.io/ppgwe](https://chandra-xd.github.io/ppgwe/).
 
